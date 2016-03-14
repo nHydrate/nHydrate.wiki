@@ -1,4 +1,4 @@
-![](http://static03.linkedin.com/img/logos/logo_linkedin_88x22.png)
+![](https://media.licdn.com/mpr/mpr/shrinknp_100_100/p/2/000/038/391/1d5188d.png)
 You can also join the LinkedIn group.
 [LinkedIn Group](http://www.linkedin.com/groups?gid=2401073)
 

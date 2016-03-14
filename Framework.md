@@ -1,5 +1,3 @@
-# Framework
-
 **Note**
 Although there are a lot of projects that can be generated, you only really need the API to start working directly connected to a database. You can generate as many or as few projects as desired. The other projects are for additional functionality and completeness. Essentially a full generation can be the API and the database project. These two projects allow you to interact, version, update your database.
 

@@ -1,6 +1,6 @@
-[image:http://static03.linkedin.com/img/logos/logo_linkedin_88x22.png]
+![](http://static03.linkedin.com/img/logos/logo_linkedin_88x22.png)
 You can also join the LinkedIn group.
-[url:http://www.linkedin.com/groups?gid=2401073]
+[LinkedIn Group](http://www.linkedin.com/groups?gid=2401073)
 
 # nHydrate Generator Features
 

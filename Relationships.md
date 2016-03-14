@@ -16,7 +16,7 @@ using (var context = new NorthwindEntities())
 ```
 
 **N->1**
-The reverse of the one-to-many relation is the many-to-one. This is essentialy the back pointer to the parent object. You will notice that the order has one customer associated with it. If the Order allows null for the customer id key in the relationship, then the CustomerItem can be null, otherwise not.
+The reverse of the one-to-many relation is the many-to-one. This is essentially the back pointer to the parent object. You will notice that the order has one customer associated with it. If the Order allows null for the customer id key in the relationship, then the CustomerItem can be null, otherwise not.
 
 ```C#
 using (var context = new NorthwindEntities())

@@ -10,10 +10,10 @@ You can manage your whole architectural framework from the modeler. The generate
 **Powerful code generation framework*
 The generated framework has just about everything you will ever need for your application’s API. There is just about no reason to go outside the framework for anything. You can version your database; perform database updates or creations; access a database in numerous ways; save data; and perform aggregate functions.
 
-*Evolutionary Database Design*
+**Evolutionary Database Design**
 Track database changes using tracking techniques. (See [Evolutionary Database Design])
 
-*Multi-Tenancy*
+**Multi-Tenancy**
 A *new* feature now allows you to build multi-tenant applications. (See [Multi-Tenancy])
 
 **Written with performance in mind**

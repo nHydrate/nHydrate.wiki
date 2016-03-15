@@ -16,7 +16,7 @@ Also notice that there is also an Import button. This functionality allows you t
 
 There are many generated scripts and all of them may not apply to your installation. The installer may have scripts blocked into sections. These sections can be selectively excluded from a particular installation or upgrade on demand. The pre-defined scripts are blocked off automatically. You can also define your own sections. This is a two step process. First you may define a section block. The syntax is as follows in one of the SQL files. The section below is named “MySection”. You may define whatever name you wish to a section. It must have a Begin block and an End block.
 
-```
+```SQL
 Database script section syntax
 --##SECTION BEGIN [MySection]
 --Add some SQL script here
@@ -25,7 +25,7 @@ Database script section syntax
 
 If you wish to exclude this section from the install, simply add it to a string list of skipped sections and pass it into the installer.
 
-```
+```C#
 var skipSections = new List<string>();
 skipSections.Add("MySection");
 var dbInstaller = new Acme.MyProj.Install.DatabaseInstaller();

@@ -115,7 +115,7 @@ If a field is defined as nullable in the database, it is nullable in code as wel
 * Fully integrated inheritance. A derived object has all of its properties and those of its parent. There is no need for a developer to know the entire inheritance hierarchy. You can work with an object as if it were stand-alone. There is no need to know which property comes from which entity in the inheritance tree.
 
 **Support for aggregate functionality**
-Call aggregates with one line of code, even with complex logic. For example you can call the count aggregate like so “CustomerCollection.GetCount(x=>x.CustomerId < 100)” (See [Code Samples]). This is strongly-typed and any change in the reference fields will be validated by the compiler. (See [Aggregates], [[Bulk Updates]])
+Call aggregates with one line of code, even with complex logic. For example you can call the count aggregate like so “CustomerCollection.GetCount(x=>x.CustomerId < 100)” (See [[Code Samples]]). This is strongly-typed and any change in the reference fields will be validated by the compiler. (See [[Aggregates]], [[Bulk Updates]])
 
 **Concurrency Control Mechanism**
 Concurrency is built-in with a timestamp field. If a database row is changed by another user while in memory, the concurrency will fail and an exception will be raised. You will never get the “lost update problem” again.

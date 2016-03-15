@@ -114,8 +114,8 @@ If a field is defined as nullable in the database, it is nullable in code as wel
 * Join tables on multiple relationships by giving each a role name. The specified name is in the generated code and is used to distinguish which relationship is being walked.
 * Fully integrated inheritance. A derived object has all of its properties and those of its parent. There is no need for a developer to know the entire inheritance hierarchy. You can work with an object as if it were stand-alone. There is no need to know which property comes from which entity in the inheritance tree.
 
-**Support for aggregate functionality**
-Call aggregates with one line of code, even with complex logic. For example you can call the count aggregate like so “CustomerCollection.GetCount(x=>x.CustomerId < 100)” (See [[Code Samples]]). This is strongly-typed and any change in the reference fields will be validated by the compiler. (See [[Aggregates]], [[Bulk Updates]])
+**Support for bulk update**
+You can build update a set of values in the database by calling the bulk update methods. These allow you to perform an Update or Delete statement by issuing a Where statement that affects any number of rows. (See [[Bulk Updates]])
 
 **Concurrency Control Mechanism**
 Concurrency is built-in with a timestamp field. If a database row is changed by another user while in memory, the concurrency will fail and an exception will be raised. You will never get the “lost update problem” again.

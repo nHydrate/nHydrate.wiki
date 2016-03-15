@@ -12,7 +12,7 @@ using (var context = new NorthwindEntities())
 		.Take(10)
 		.ToList();
 }
-'''
+```
 
 Or you can use the convenience method syntax.
 

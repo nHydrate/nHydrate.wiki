@@ -13,17 +13,3 @@ using (var context = new NorthwindEntities())
 		.ToList();
 }
 ```
-
-Or you can use the convenience method syntax.
-
-```C#
-using (var context = new NorthwindEntities())
-{
-	//Use the Paging object and specify a Where and OrderBy clause
-	var paging = new nHydrate.EFCore.DataAccess.Paging(50, 10);
-	var customerList = context.Customer.GetPagedResults(
-		x => x.ContactName == "Chris", 
-		x => x.ContactName, 
-		paging);
-}
-'''

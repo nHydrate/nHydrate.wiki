@@ -1,8 +1,12 @@
-![](https://media.licdn.com/mpr/mpr/shrinknp_100_100/p/2/000/038/391/1d5188d.png)
-You can also join the LinkedIn group.
-[LinkedIn Group](http://www.linkedin.com/groups?gid=2401073)
+<p align="center">
+<img src="http://nhydrate.com/images/vsix-gallery-small.png" /?
+</p>
 
-# nHydrate Generator Features
+You can also join the LinkedIn group.
+[LinkedIn Group](https://www.linkedin.com/groups/2401073/)
+
+
+# nHydrate ORM Features
 
 **True Model Driven Architecture (MDA)**
 You can manage your whole architectural framework from the modeler. The generated code allows you manage your database and all underlying framework code. You literally can concentrate on the business rules of your application not the framework. (See [[Framework|Framework]])

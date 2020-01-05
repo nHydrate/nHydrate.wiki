@@ -32,9 +32,6 @@ After looking at many other code generators what is your biggest gripe. Chances 
 **Numerous Building Blocks**
 The framework allows you to model and generate Entities, Typed Lists, Typed Views, and Stored Procedures. (See [[Custom Stored Procedures]])
 
-**Entity Inheritance**
-Using inheritance is easy. Simply set the parent table of an entity. It is that simple. If the validation criteria is met, the generator will create a seemly object inheritance hierarchy. When referencing a child object, all parent properties, methods and custom code are available. This is because inherited objects are really derived in code from the base objects. (See [[Inheritance]])
-
 **Support for all relation types**
 You can model and generate 1:1, 1:N, and N:M relations in the model. There is no need to write any custom for select by defined database relationships. (See [[Relationships]])
 

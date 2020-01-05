@@ -102,7 +102,7 @@ All generated code uses various well-known patterns to form a working layer and 
 All classes are generated as partial classes with a gen-once file and a gen-always file. You can add any code you to the gen-once file and it is never overwritten. This code is merged with the generated class file to create one class. There is no need to write code only in specified regions like most code generators. You can write any free form code you wish.
 
 **Partial classes**
-Generated code is built with partial classes, which makes it easy to extend the generated code, through the partial class mechanism in .NET 2.0+.
+Generated code is built with partial classes, which makes it easy to extend the generated code. All entity objects are created with a generated and a gen-once file. The generated file will always be overwritten with model changes. However the gen-once file will never be overwritten. You can define class extensions, extra properties, custom methods, etc on any entity or class.
 
 **Generics and nullable types supported**
 If a field is defined as nullable in the database, it is nullable in code as well.

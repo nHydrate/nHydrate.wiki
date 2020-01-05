@@ -128,6 +128,6 @@ Concurrency is built-in with a timestamp field. If a database row is changed by 
 If there is some custom action or query that you need that is not provided by the framework, you can include it in the framework with custom view and custom stored procedure. This allows strongly-typed objects to be generated based on your custom specification and parameters.
 
 **Start Working Immediately**
-There is no setup time for days and weeks. Simple reverse engineer your database into a model (or create one from scratch). Setup your metadata, naming schema, etc and generate. You can start building code immediately. There are no cumbersome XML configuration files to write by hand!
+There is no setup time for days and weeks. Simply reverse engineer your database into a model (or create one from scratch). Setup your metadata, naming schema, etc and generate. You can start building code immediately. There are no cumbersome XML configuration files to write by hand!
 
 # Conceive, Model, Generate

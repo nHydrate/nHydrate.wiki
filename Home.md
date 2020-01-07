@@ -1,5 +1,5 @@
 <p align="center">
-<img src="http://nhydrate.com/images/vsix-gallery-small.png" /?
+<img src="http://nhydrate.org/images/vsix-gallery-small.png" /?
 </p>
 
 You can also join the LinkedIn group.

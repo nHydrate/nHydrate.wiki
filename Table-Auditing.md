@@ -7,6 +7,7 @@ When you generate the Installer project, all database scripts are created or cha
 If a table is marked for auditing then additional API methods are created. There are two sets of methods: instance and static. The instance methods are generated on the actual business object. This allows you to get audit records for a specific entity just by calling its "GetAuditRecords" method. The records returned are based on the primary key of the actual business object. There are various overloads of course. You can get all audits for a primary key or paginated and limit by date as well.
 
 ```C#
+var customerId = 0;
 using (var context = new MyEntities())
 {
     //Get all customers
@@ -14,17 +15,21 @@ using (var context = new MyEntities())
 
     //Get the first customer in the list
     var customer = customerCollection.FirstOrDefault();
+    customerId = customer.CustomerId
+}
 
-    //Get all audit records for this 1 customer
-    var allrecords = customer.GetAuditRecords();
-
-    //Get all paged records (page 2, 10/page)
-    var pagedrecords = customer.GetAuditRecords(2, 10);
-
-    //Get paged records (page 2, 10/page) 
-    //for all of yesterday
-    var pagedrecords2 = customer.GetAuditRecords(2, 10, 
-	DateTime.Now.Date.AddDays(-1), DateTime.Now.Date);
+//Use the Audit context to query audit records
+using (var context = new MyAuditEntities())
+{
+    //Get all audit records for this customer
+    //Take 100 reocrds
+    var startDate = DateTime.Now.Date.AddDays(-1);
+    var endDate = startDate.AddDays(1);
+    var allrecords = context.CustomerAudit
+      .Where(x => x.CustomerId == customerId && startDate <= x.AuditDate && x.AuditDate < endDate)
+      .Take(100)
+      .OrderBy(x => x.AuditDate)
+      .ToList();
 
     //Loop and show all audit records in output window
     foreach (var audit in allrecords)

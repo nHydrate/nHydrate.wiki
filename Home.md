@@ -60,7 +60,7 @@ Only 'dirty' entities are persisted to the database. The entire parent-child hie
 All objects are disconnected from the database and from every other object. You can use the entity objects, typed list objects and typed view objects without having a connection to the database; no database connection is kept open after you have fetched an entity. All loading and persistence is atomic.
 
 **Server-side paging**
-Full paging support is available for collections. Paging is performed on the database server, so only necessary data is brought to the client and loaded into memory. (See [[Paging]])
+Full paging support is available for collections. Paging is performed on the database server, so only necessary data is brought to the client and loaded into memory.
 
 **In-memory filtering and sorting using LINQ**
 Use the new LINQ syntax to sort or filter data in memory.

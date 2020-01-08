@@ -71,38 +71,17 @@ Two types of auditing are supported. The first is built-in fields for tables tha
 **Validation support**
 There is a validation framework, which makes it very easy to add validation code to the generated classes and intercept actions on the entities. Each property has events that are raised during and after modifications. There are also hooks in to the Persistence mechanisms. The framework also supports client-side null validation and length validation before you save changes.
 
-**Singularization and Pluralization of Entity Names**
-Singularization of entities and pluralization of lists is built-in. 
-
-**Exclude fields from entity fetches**
-You can define components on tables which are subsets of tables. You can manipulate these entities just like tables, even persisting them. This is quiet useful for legacy systems or large tables with blob or image fields.
-
 **Callbacks and Notifications**
 The generated objects follow the observer pattern in that you can register for notification of events. Each object has a global event that is raised before and after a field is changed. There are also events for each individual field so you can capture a message for a single field.
 
-**Unit of Work and multi-versioning of entities or sets**
-You inheritably define a unit of by using the framework. All CRUD actions are built-up and saved at one time in one transaction. This is a unit of work and all action will succeed or fail as an atomic transaction.
-
-**Advanced lazy loading/load on demand**
-Walk any relationship in the model with no custom code at all. This is built-in and you get it out of the box. Simply call a related object or collection of an entity and if it is not already in the subdomain it will be loaded automatically. This is completely transparent to you.
-
-**Advanced prefetch functionality of related entities**
-Lazy loading is the easiest way to get data, but you can also define the entities to be loaded and do so in a transaction.
-
 **Load objects with LINQ syntax**
-You can load any collection with a strongly-typed LINQ syntax. If your model changes, you will get a compile time error. You will not ship a product to break in the field anymore. There is never a reason to retrieve an entity property by string value like a dataset. (See [[Code Samples]])
+Being Entity Framework the full LINQ syntax is available for queries. When a model changes, compile time errors are generated alerting developers to problems.
 
 **Patterns based generated code**
-All generated code uses various well-known patterns to form a working layer and to deliver its functionality. Patterns used are the Observer, Active Record, Repository, Visitor, Composite, and Interpreter and Data Transfer patterns. (See [[Standards]])
-
-**Code added to the generated classes is preserved**
-All classes are generated as partial classes with a gen-once file and a gen-always file. You can add any code you to the gen-once file and it is never overwritten. This code is merged with the generated class file to create one class. There is no need to write code only in specified regions like most code generators. You can write any free form code you wish.
+All generated code uses various well-known patterns that forms its functionality. Some patterns used are the Observer, Active Record, Repository, Visitor, Composite, and Interpreter and Data Transfer patterns.
 
 **Partial classes**
-Generated code is built with partial classes, which makes it easy to extend the generated code. All entity objects are created with a generated and a gen-once file. The generated file will always be overwritten with model changes. However the gen-once file will never be overwritten. You can define class extensions, extra properties, custom methods, etc on any entity or class.
-
-**Generics and nullable types supported**
-If a field is defined as nullable in the database, it is nullable in code as well.
+All classes are generated as partials with a gen-once file and a gen-always file. Add any code to the gen-once file and it is never overwritten. This allows for the easy extension and customization of entities.
 
 **Fully object oriented, typed query mechanism**
 * Table joins seen as object relations and used to create object and list references on an entity
@@ -115,14 +94,11 @@ If a field is defined as nullable in the database, it is nullable in code as wel
 * Join tables on multiple relationships by giving each a role name. The specified name is in the generated code and is used to distinguish which relationship is being walked.
 * Fully integrated inheritance. A derived object has all of its properties and those of its parent. There is no need for a developer to know the entire inheritance hierarchy. You can work with an object as if it were stand-alone. There is no need to know which property comes from which entity in the inheritance tree.
 
-**Support for bulk update**
-You can build update a set of values in the database by calling the bulk update methods. These allow you to perform an Update or Delete statement by issuing a Where statement that affects any number of rows. (See [[Bulk Updates]])
-
 **Concurrency Control Mechanism**
-Concurrency is built-in with a timestamp field. If a database row is changed by another user while in memory, the concurrency will fail and an exception will be raised. You will never get the “lost update problem” again.
+Concurrency is built-in with a timestamp field. If a database row is changed by another user while in memory, the concurrency will fail and an exception will be raised. This removes the “lost update problem” problem, where multiple users change the same record simultaneously.
 
 **Dynamic SQL Support**
-If there is some custom action or query that you need that is not provided by the framework, you can include it in the framework with custom view and custom stored procedure. This allows strongly-typed objects to be generated based on your custom specification and parameters.
+If a some custom action or query is required, it can be included in the model with a custom view and stored procedure. This allows strongly-typed entities to be generated based on your custom specification and parameters.
 
 **Start Working Immediately**
 There is no setup time for days and weeks. Simply reverse engineer your database into a model (or create one from scratch). Setup your metadata, naming schema, etc and generate. You can start building code immediately. There are no cumbersome XML configuration files to write by hand!

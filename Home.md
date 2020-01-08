@@ -6,7 +6,7 @@ You can also join the LinkedIn group.
 [LinkedIn Group](https://www.linkedin.com/groups/2401073/)
 
 
-# nHydrate ORM Features
+# nHydrate for Entity Framework
 
 **True Model Driven Architecture (MDA)**
 You can manage your whole architectural framework from the modeler. The generated code allows you manage your database and all underlying framework code. You literally can concentrate on the business rules of your application not the framework. (See [[Framework|Framework]])

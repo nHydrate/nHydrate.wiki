@@ -105,4 +105,7 @@ If a some custom action or query is required, it can be included in the model wi
 **Start Working Immediately**
 There is no setup time for days and weeks. Simply reverse engineer your database into a model (or create one from scratch). Setup your metadata, naming schema, etc and generate. You can start building code immediately. There are no cumbersome XML configuration files to write by hand!
 
-# Conceive, Model, Generate
+<p align="center" style="padding-top:20px;">
+<img src="http://nhydrate.org/images/nhydrate-medium.png" title="nHydrate, Conceive, Model, Generate" >
+</p>
+

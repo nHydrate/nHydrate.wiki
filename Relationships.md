@@ -29,14 +29,14 @@ using (var context = new NorthwindEntities())
 **N->M**
 A relationship that relational databases do not handle is the many-to-many. The standard way of handling this functionality is to add an intermediary table with a relationship to each of the primary tables. This works but clouds code as it is a convenience not part f your model. The framework handles this by using the tertiary table paradigm but hiding its implementation details from you. So each of your primary objects have an object list on them not a pointer to a "non-real" table.
 
-Lets say we have an Order and Product table. An Order has many Products and a Products can be assigned to many Orders. In our model, we create both entities and also the intermediary OrderProduct table. We map the primary keys of each primary table to the middle table to get the standard way of associating data. However now we mark the middle table with the IsAssociative meta data. Now when the code is generated we can use code as follows.
+Lets say we have an Order and Product table. An Order has many Products and a Product can be assigned to many Orders. In our model, we create both entities and also the intermediary OrderProduct table. We map the primary keys of each primary table to the middle table to get the standard way of associating data. However now we mark the middle table with the IsAssociative property in the model. Now when the code is generated we can use code as follows.
 
 ```C#
 using (var context = new NorthwindEntities())
 {
 	var order = context.Order.FirstOrDefault();
-	var product = order.ProductList.FirstOrDefault();
-	var orderList = product.OrderList.FirstOrDefault();
+	var product = order.AssociatedProductList.FirstOrDefault();
+	var orderList = product.AssociatedOrderList.FirstOrDefault();
 }
 ```
 

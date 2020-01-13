@@ -28,6 +28,9 @@ The generated code allows you to query data with minimal code. It is all Entity 
 **Simple Syntax**
 Unlike many code generators, you can perform many actions with one line of code. Many generators do create source code, but it takes a lot of code to use it. nHydrate allows you to select, persist, even bulk update in one line. (See [[Code Samples]])
 
+**Many-to-Many**
+We have added additional support for many-to-many relations. Standard Entity Framework requires a cumbersome intermediate entity paradigm in order to support this type of relation. This has been simplified this process to be more intuitive. (See [[Many-to-Many]])
+
 **Visual Studio Integration**
 After looking at many other code generators what is your biggest gripe. Chances are it is no VS.NET integration. With complete integration into the .NET environment, your classes are generated right into the Project Explorer. There is no need to manually include files in your project. After your generation is complete you can compile, that simple. (See [[VS Integration]])
 

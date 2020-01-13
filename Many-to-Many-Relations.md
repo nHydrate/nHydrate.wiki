@@ -3,6 +3,7 @@ Standard Entity Framework requires that an intermediate entity be created and ma
 Normally you would have to create code like this.
 
 ```C#
+// Standard Entity Framework
 var newBook = new Book();
 var newCategory = new Category();
 var newBookCategory = new BookCategory {
@@ -13,6 +14,7 @@ var newBookCategory = new BookCategory {
 However now you can create these objects and simply associate them directly with each other. There is no need to ever deal with the intermediate table directly.
 
 ```C#
+// nHydrate generated Entity Framework
 var newBook = new Book();
 var newCategory = new Category();
 newBook.AssociateCategory(newCategory);

@@ -45,7 +45,7 @@ Notice that you never see the intermediary table. As far as a software developer
 **1->1**
 You may wish to create a one-to-one table relationship. This can be done by giving both tables the same type of primary key (type and cardinality) and creating an association. This would normally be a 1->N relation, but if the referenced columns are the primary keys of both table and the child table's columns are marked as with the unique metadata the code is generated with a single Item property not a List property.
 
-Assume we have a Customer->CustomerResume relation and we make this a one-to-one relation. The code can them be used as follows.
+Assume we have a Customer->CustomerResume relation and we make this a one-to-one relation. The code can then be used as follows.
 
 ```C#
 using (var context = new NorthwindEntities())

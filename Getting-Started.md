@@ -2,21 +2,21 @@ The nHydrate ORM is a modeler extension for Visual Studio. It allows for a model
 
 After the extension is installed, you can start using it by adding a model. The easiest way to start is to create a blank solution and then in it create a .NET Core console application. The modeler must be in a project, so creating a console application provides a place to house the model file as well as build some tests later.
 
-
+![](http://nhydrate.org/images/getting-started-1.png)
 
 Right click the project and select Add New Item from the menu. The add item menu will appear. Select and nHydrate model file. A new model dialog prompt is shown asking for Company Name and Project Name. These will be used to create the data access and installer projects. The generated projects will be in the  [CompanyName].[ProjectName].[ProjectType] format. In this sample, I have used “Acme” and “TestProject” respectively. After setting values and pressing OK, a blank canvas will be visible.
 
 The Visual Studio toolbox has an nHydrate section when a model is open. Drag two entities onto the canvas. I have named them “Customer” and “Order”. In the Customer entity, change the default primary key to “CustomerId” and then add two properties “FirstName” and “LastName”. There are numerous attributes that can be set on each entity property such as nullable, indexable, etc. On the second entity, name it “Order” and add two properties “CustomerId” and “Price”, both non-nullable.
 
-
+![](http://nhydrate.org/images/getting-started-2.png)
 
 Now a relationship can be drawn between them. In the toolbox, click the “Association” item and click the Customer entity (as the parent) and drag a line to the Order entity (with the foreign key). A dialog is displayed to confirm the association. Since the primary key of the first table matches a property in the target table, it defaults to this field to make the association. Press the OK button a new relationship is formed. This is a full model and can be generated. 
 
-
+![](http://nhydrate.org/images/getting-started-3.png)
 
 Right-click on a blank section of canvas and choose the Model|Generate menu. There are three generators out of the box. The first creates the actual data access layer (DAL) of C# objects. The other two are for database installers: one each for SQL Server and Postgres. Uncheck Postgres and just create the DAL and SQL installer.
 
-
+![](http://nhydrate.org/images/getting-started-4.png)
 
 After the two projects are created, the solution should now have three projects in it. It is not quite ready to run yet. Entity Framework can be used with multiple database providers so a specific one must be setup in order to make an actual database connection. When compiling the solution, there is one intentional error. Click on the error and notice that it is in the data context OnConfiguring method. This is where the actual data provider must be setup. There are instructions on how to do this. 
 

@@ -5,6 +5,8 @@
 You can also join the LinkedIn group.
 [LinkedIn Group](https://www.linkedin.com/groups/2401073/)
 
+Clone the [Simple Model](https://github.com/nHydrate/EFCoreSimpleTest) project
+
 
 # nHydrate for Entity Framework Core
 [Getting Started](https://github.com/nHydrate/nHydrate/wiki/Getting-Started)
